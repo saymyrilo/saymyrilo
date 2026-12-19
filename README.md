@@ -1,6 +1,6 @@
 <!-- Theme: meadow. Built from reference seed 5CE091 plus the new sprites. Green blocks in the images are placeholders for art that does not exist yet. -->
 <p align="center">
-  <img src="assets/banner.gif" width="960" alt="Animated pixel art banner: a small lantern robot walks through a sunny meadow, stops to blink, and walks on while data packets flow through the pipe below. Name plate: SAYMYRILO. Seed 5CE091.">
+  <img src="assets/banner.gif" width="960" alt="Animated pixel art banner: a small lantern robot walks through a sunny meadow, stops to blink, and walks on while data packets flow through the pipe below. Name plate: SAYMYRILO.">
 </p>
 
 <p align="center">
