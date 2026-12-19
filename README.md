@@ -22,8 +22,8 @@
 <p align="center"><img src="assets/title_inventory.png" width="956" alt="Inventory"></p>
 
 <table>
-<tr><td width="50%"><a href="https://github.com/saymyrilo/traceable-fault-isolation"><img src="assets/card_0.png" width="474" alt="Fault Lens: traces faults. Status demo + video."></a><br><a href="https://github.com/saymyrilo/traceable-fault-isolation"><code>traceable-fault-isolation</code></a> · explainer video and live demo</td><td width="50%"><a href="https://github.com/saymyrilo/musicdb"><img src="assets/card_1.png" width="474" alt="Vinyl Archive: 1990-2020. Status shipped."></a><br><a href="https://github.com/saymyrilo/musicdb"><code>musicdb</code></a> · MySQL, 1990 to 2020</td></tr>
-<tr><td width="50%"><a href="https://github.com/saymyrilo/homelab"><img src="assets/card_2.png" width="474" alt="Rack Core: vms + docker. Status ongoing."></a><br><a href="https://github.com/saymyrilo/homelab"><code>homelab</code></a> · VMs, SSH, Docker Compose</td><td width="50%"><a href="https://github.com/saymyrilo/edd"><img src="assets/card_3.png" width="474" alt="Graph Orb: second brain. Status ongoing."></a><br><a href="https://github.com/saymyrilo/edd"><code>edd</code></a> · personal knowledge graph</td></tr>
+<tr><td width="50%"><a href="https://github.com/saymyrilo/traceable-fault-isolation"><img src="assets/card_0.png" width="474" alt="Fault Lens: traces faults. Status demo + video."></a><br><a href="https://github.com/saymyrilo/traceable-fault-isolation"><code>traceable-fault-isolation</code></a></td><td width="50%"><a href="https://github.com/saymyrilo/musicdb"><img src="assets/card_1.png" width="474" alt="Vinyl Archive: 1990-2020. Status shipped."></a><br><a href="https://github.com/saymyrilo/musicdb"><code>musicdb</code></a></td></tr>
+<tr><td width="50%"><a href="https://github.com/saymyrilo/homelab"><img src="assets/card_2.png" width="474" alt="Rack Core: vms + docker. Status ongoing."></a><br><a href="https://github.com/saymyrilo/homelab"><code>homelab</code></a></td><td width="50%"><a href="https://github.com/saymyrilo/edd"><img src="assets/card_3.png" width="474" alt="Graph Orb: second brain. Status ongoing."></a><br><a href="https://github.com/saymyrilo/edd"><code>edd</code></a></td></tr>
 </table>
 
 <p align="center"><img src="assets/title_save_point.png" width="956" alt="Save point"></p>
@@ -33,5 +33,5 @@
 </p>
 
 <p align="center">
-  <a href="[LINKEDIN URL]">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/saymyrilo/">LinkedIn</a>
 </p>
